@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dali Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-aura" aria-hidden="true"></div>
+    <main class="site-shell">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-portrait.png" aria-hidden="true">
+        <source src="assets/hero-video.mp4" type="video/mp4" />
+      </video>
+      <div class="ambient ambient-a"></div>
+      <div class="ambient ambient-b"></div>
+      <div class="pixel-grid" aria-hidden="true"></div>
+
+      <header class="topbar glass-panel">
+        <a class="brand" href="#" aria-label="Dali Studio 首页">
+          <span class="brand-mark"></span>
+          <span>Dali</span>
+        </a>
+        <nav class="nav-links" aria-label="主导航">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#works">Works</a>
+          <a href="#about">About</a>
+          <a href="#cv">CV</a>
+        </nav>
+        <div class="header-actions">
+          <button class="menu-button">
+            Menu
+            <span class="dot-grid" aria-hidden="true"></span>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Personal Design Studio</p>
+          <h1>DANIEL'S<br />PORTFOLIO</h1>
+          <p class="intro">
+            BRANDING·UI/UX·MOTION·ART DIRECTION
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#cv">Check My CV</a>
+            <a class="secondary-action" href="#works">View My Protfolio <span>↗</span></a>
+          </div>
+        </div>
+
+        <section class="stats-card glass-panel" aria-label="项目数据">
+          <div class="stat-tile">
+            <video autoplay muted loop playsinline aria-hidden="true">
+              <source src="assets/project-unity-china.mp4" type="video/mp4" />
+            </video>
+            <strong>Unity China</strong>
+          </div>
+          <div class="stat-tile">
+            <video autoplay muted loop playsinline aria-hidden="true">
+              <source src="assets/project-gm-china.mp4" type="video/mp4" />
+            </video>
+            <strong>GM China</strong>
+          </div>
+          <div class="stat-tile">
+            <video autoplay muted loop playsinline aria-hidden="true">
+              <source src="assets/project-e-planet.mp4" type="video/mp4" />
+            </video>
+            <strong>E-Planet</strong>
+          </div>
+        </section>
+
+        <section class="partners" aria-label="合作方向">
+          <p>Selected Focus</p>
+          <div>
+            <span>Branding</span>
+            <span>Portfolio</span>
+            <span>Motion</span>
+            <span>Interface</span>
+            <span>Creative Code</span>
+            <span>Campaign</span>
+          </div>
+        </section>
+      </section>
+
+      <section class="resume-section" id="cv">
+        <span class="section-anchor" id="services"></span>
+        <span class="section-anchor" id="works"></span>
+        <span class="section-anchor" id="about"></span>
+        <div class="resume-orb resume-orb-a" data-parallax="-0.08" aria-hidden="true"></div>
+        <div class="resume-orb resume-orb-b" data-parallax="0.12" aria-hidden="true"></div>
+
+        <div class="resume-heading" data-parallax="-0.04">
+          <p class="eyebrow"><span></span> Designer Resume</p>
+          <h2>Senior innovation visual designer</h2>
+          <p>
+            Automotive HMI, intelligent cockpit experience, visual systems, and AI-emotionalized interaction design.
+          </p>
+        </div>
+
+        <div class="resume-layout">
+          <div class="resume-main">
+            <article class="resume-card glass-panel" data-parallax="-0.035">
+              <span class="section-index">01</span>
+              <h3>Profile</h3>
+              <p>
+                With extensive automotive interaction design and visual design experience, I participated in the
+                development of several trending automotive modules for Chevrolet, Cadillac, Red Flag, Avatr and Buick
+                GL8. My focus is on AI-emotionalized interaction based on L3-L4 intelligent driving to enhance the user
+                experience for the next generation new energy vehicles.
+              </p>
+            </article>
+
+            <article class="resume-card glass-panel timeline-card" data-parallax="0.04">
+              <span class="section-index">02</span>
+              <h3>Employment History</h3>
+
+              <div class="timeline-item">
+                <span class="timeline-number">2.1</span>
+                <h4>Senior Visualization Designer, Unity China, Shanghai</h4>
+                <time>June 2024 — Present</time>
+                <ul>
+                  <li>Led the end-to-end concept design for Unity-based Smart Cockpit Demo 5.0.</li>
+                  <li>Led complete HMI design for Audi vehicles, from system launcher to feature modules.</li>
+                  <li>Developed Smart Driving scenarios for BYD vehicles and intelligent in-car scenes for Jetour.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-number">2.2</span>
+                <h4>Senior Visualization Designer, General Motors China, Shanghai</h4>
+                <time>March 2023 — June 2024</time>
+                <ul>
+                  <li>Analyzed trending visual languages, competitors, and brand design concepts for General Motors.</li>
+                  <li>Converted research data into design concepts using C4D, AE, Sketch, Photoshop, and Figma.</li>
+                  <li>Created theme design sets, dome show visuals, and Buick Regal VCS 2.0 interface concepts.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-item">
+                <span class="timeline-number">2.3</span>
+                <h4>HMI Designer, Shanghai Yixing Electronic Technology Co., Ltd.</h4>
+                <time>March 2021 — March 2023</time>
+                <ul>
+                  <li>Worked as a core member of the UI-UX team on AI-emotionalized interaction design projects.</li>
+                  <li>Delivered work for Hongqi HMI 4.0, Avatr E11 OTA, Changan 3D scene-based in-car systems, and more.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="resume-card glass-panel education-card" data-parallax="-0.025">
+              <span class="section-index">03</span>
+              <h3>Education</h3>
+              <div>
+                <h4>Master of Arts in Digital Media, University for the Creative Arts, Farnham, UK</h4>
+                <time>September 2019 — December 2020</time>
+                <p>
+                  Final major project: interface design and program development for a wellbeing monitoring app for UK
+                  international students.
+                </p>
+              </div>
+              <div>
+                <h4>Bachelor of Arts in Digital Media, Jilin University of the Arts, Jilin, China</h4>
+                <time>September 2015 — June 2019</time>
+              </div>
+            </article>
+
+            <aside class="resume-sidebar glass-panel" data-parallax="0.05">
+              <div class="profile-badge">
+                <div class="profile-avatar">DL</div>
+                <div>
+                  <h3>Da Li</h3>
+                  <p>Senior Specialist Innovation Visual Designer</p>
+                </div>
+                <div class="profile-meta" aria-label="联系方式和链接">
+                  <span>(0086) 18204545266</span>
+                  <span>lida9603@163.com</span>
+                  <a href="https://www.behance.net/daneilli">behance.net/daneilli</a>
+                </div>
+              </div>
+
+              <div class="resume-block skill-stack">
+                <h4>Skills</h4>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Creativity</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Ability to Work in a Team</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Communication Skills</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Research</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Cinema 4D</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Sketch</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Figma</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Adobe After Effect</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 100%">
+                  <span>Adobe Photoshop</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 82%">
+                  <span>Unity</span>
+                  <i></i>
+                </div>
+                <div class="skill-row" style="--level: 72%">
+                  <span>Unreal Engine</span>
+                  <i></i>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
